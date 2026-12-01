@@ -4,7 +4,7 @@ An independent React + Vite frontend prototype created for the **Full Stack Deve
 
 - **Original Website Reference:** [https://cynbit.in/](https://cynbit.in/)
 - **GitHub Repository:** [https://github.com/Nitin8360/Cynbit-Website-Internship](https://github.com/Nitin8360/Cynbit-Website-Internship)
-- **Live Deployment (Vercel):** _Pending deployment (will be updated once deployed)_
+- **Live Deployment (Vercel):** [https://cynbit-ui-improvements.vercel.app/](https://cynbit-ui-improvements.vercel.app/)
 
 > **Disclaimer:** This is an independent frontend prototype built without access to Cynbit Technologies' private source code or backend services. It demonstrates proposed UI/UX, accessibility, and responsiveness improvements without modifying the production website.
 
